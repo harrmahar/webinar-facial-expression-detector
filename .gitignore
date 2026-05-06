@@ -1,0 +1,19 @@
+# Virtual environment
+cv-env/
+
+# Screenshot & output hasil sesi
+screenshots/
+ringkasan_sesi_*.png
+
+# Laporan
+*.docx
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# macOS
+.DS_Store

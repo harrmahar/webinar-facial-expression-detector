@@ -1,0 +1,11 @@
+# Requirements - Deteksi Ekspresi Wajah
+# Install dengan: pip install -r requirements.txt
+
+deepface==0.0.79
+retina-face==0.0.17
+opencv-python
+matplotlib==3.8.0
+numpy==1.26.4
+tensorflow-macos==2.15.0
+keras==2.15.0
+mediapipe==0.10.9
